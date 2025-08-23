@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Task Manager</h1>
+            <button id="darkModeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="theme-toggle-icon">🌙</span>
+                <span class="theme-toggle-text">Dark Mode</span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <section class="task-input">
+            <h2>Add New Task</h2>
+            <form id="taskForm" aria-label="Add task form">
+                <div class="input-group">
+                    <label for="taskInput">Task Description</label>
+                    <input type="text" id="taskInput" name="taskInput" 
+                           placeholder="Enter your task" required
+                           aria-required="true">
+                </div>
+                <button type="submit" class="btn-add">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-list">
+            <h2>Your Tasks</h2>
+            <div class="task-filters" role="toolbar" aria-label="Task filter options">
+                <button class="filter-btn active" data-filter="all" aria-pressed="true">All Tasks</button>
+                <button class="filter-btn" data-filter="pending" aria-pressed="false">Pending</button>
+                <button class="filter-btn" data-filter="completed" aria-pressed="false">Completed</button>
+            </div>
+            <ul id="tasks" aria-label="Task list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Task Manager. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
